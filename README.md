@@ -1,5 +1,4 @@
 - 🧠 Former Researcher at PUT Mobile Robots Lab
-- ✒️ Studied Automatic Control & Robotics (dropped out to build Neuronav)
 - 🤖 Co-authored 3 papers on Neural Perception & 3D Mapping (NeRF, SDF, Gaussian Splats)
-- 🚀 Founder of Neuronav, building shared spatial memory for robots
-- 🌱 Interested in SLAM, Spatial AI, and Robot Perception
+- 🚀 Founder of Arcland - Validation infrastructure for Outdoor Robots
+- 🌱 Interested in Autonomy, Spatial AI, and Robot Perception

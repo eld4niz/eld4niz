@@ -1,4 +1,4 @@
 - 🧠 Former Researcher at PUT Mobile Robots Lab
 - 🤖 Co-authored 3 papers on Neural Perception & 3D Mapping (NeRF, SDF, Gaussian Splats)
-- 🚀 Founder of Arcland - Validation infrastructure for Outdoor Robots
-- 🌱 Interested in Autonomy, Spatial AI, and Robot Perception
+- 🚀 Founder of opensense - modern platform for spatial ai
+- 🌱 Interested in Spatial AI & Robotics
